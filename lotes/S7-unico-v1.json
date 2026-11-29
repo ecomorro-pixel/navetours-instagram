@@ -1,0 +1,22 @@
+{
+  "id": "S7-unico-v1",
+  "tipo": "unico",
+  "articulo": "S7 · Atacama and Patagonia in One Trip: Connecting Desert and Ice",
+  "publicar": "2026-12-05T10:00:00-03:00",
+  "caption": "Spend a few days in the desert, and the water and green of Patagonia feel different when you arrive.\n\nTorres del Paine is the main experience of the Patagonia half, with Puerto Natales as our base.\n\nPlan your Patagonia trip. Link in bio.\n\n#torresdelpaine #patagonia #puertonatales #chileanpatagonia",
+  "laminas": [
+    {
+      "plantilla": "destino",
+      "campos": {
+        "eyebrow": "Chilean Patagonia",
+        "title": "Torres del Paine",
+        "line": "The main experience of the Patagonia half: give it enough time.",
+        "photo": "torres-del-paine-salto-grande.jpg",
+        "alt": "Salto Grande waterfalls, Torres del Paine National Park",
+        "foco": "50% 50%",
+        "texto": "abajo"
+      }
+    }
+  ],
+  "nota": "No hay foto nueva de Puerto Natales ni de Torres del Paine con montañas icónicas (las mejores ya estaban usadas), así que usé Salto Grande y el bosque de lenga, ambos de Torres del Paine. Revisar el foco, que no puedo ver las fotos."
+}
