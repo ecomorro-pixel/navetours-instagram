@@ -1,0 +1,22 @@
+{
+  "id": "S6-unico-v1",
+  "tipo": "unico",
+  "articulo": "S6 · Patagonia in March and April: The Case for Shoulder Season",
+  "publicar": "2026-12-05T10:00:00-03:00",
+  "caption": "Big hikes in autumn? Often yes, with more preparation and more room in the schedule.\n\nIn Torres del Paine and across Patagonia, we look at the operating conditions for your dates and plan extra days, so a weather change does not cost you the experience.\n\nPlan your Patagonia trip. Link in bio.\n\n#patagonia #torresdelpaine #autumntravel #shoulderseason #tailormadetravel",
+  "laminas": [
+    {
+      "plantilla": "destino",
+      "campos": {
+        "eyebrow": "Chilean Patagonia",
+        "title": "Torres del Paine",
+        "line": "Big hikes are often still possible in autumn, with extra days built in.",
+        "photo": "torres-del-paine-cuernos.jpg",
+        "alt": "Torres del Paine landscape in Patagonia, Chile",
+        "foco": "50% 50%",
+        "texto": "arriba"
+      }
+    }
+  ],
+  "nota": "No hay foto nueva de Lakes and Volcanoes que el artículo permita nombrar con seguridad, así que el post único usa Torres del Paine (W Trek y O Circuit se mencionan en el artículo). Todas las fotos son de Torres del Paine, sin repetir; el destino usa torres-del-paine-cuernos.jpg, sin personas, pero conviene revisar el encuadre y la posición del texto."
+}
