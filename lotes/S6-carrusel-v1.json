@@ -1,0 +1,67 @@
+{
+  "id": "S6-carrusel-v1",
+  "tipo": "carrusel",
+  "articulo": "S6 · Patagonia in March and April: The Case for Shoulder Season",
+  "publicar": "2026-12-30T10:00:00-03:00",
+  "caption": "March offers a balance between calm and relatively favorable weather in Patagonia.\n\nApril brings stronger autumn color, and a bit more chance of unstable weather. Three ideas for designing a route for autumn instead of copying a summer one.\n\nThe full guide is on our journal. Link in bio.\n\n#patagonia #shoulderseason #autumntravel #tailormadetravel #chile",
+  "laminas": [
+    {
+      "plantilla": "portada",
+      "campos": {
+        "eyebrow": "March and April",
+        "title": "Patagonia in Autumn: Shoulder Season",
+        "subtitle": "Quieter trails, autumn color and room to adjust the plan.",
+        "photo": "carretera-austral.jpg",
+        "alt": "Carretera Austral in Patagonia",
+        "page": "1/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "01",
+        "title": "Start with March",
+        "body": "March offers a balance between calm and relatively favorable weather. If you want to try shoulder season in Patagonia with the fewest trade-offs, this is where we would start.",
+        "photo": "caleta-tortel.jpg",
+        "alt": "Caleta Tortel in Patagonia",
+        "page": "2/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "02",
+        "title": "Choose April for color",
+        "body": "April brings stronger autumn color in Patagonia, but also a higher chance of unstable weather. It rewards travelers who accept that the plan may move.",
+        "photo": "parque-pumalin.jpg",
+        "alt": "Parque Pumalín in Patagonia",
+        "page": "3/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "03",
+        "title": "Leave room in the plan",
+        "body": "In Patagonia, boat trips, glacier visits and hikes are the most exposed to weather. We design fewer packed days and a free half day here and there, so one change does not affect the whole trip.",
+        "photo": "rio-baker.jpg",
+        "alt": "Río Baker in Patagonia",
+        "page": "4/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "cierre",
+      "campos": {
+        "title": "Autumn deserves its own design",
+        "body": "A summer itinerary moved to April is the most common mistake. Read the full guide to Patagonia in March and April.",
+        "cta": "Link in bio",
+        "page": "5/5"
+      }
+    }
+  ],
+  "nota": "El artículo no nombra lugares concretos de la Patagonia (ni Torres del Paine ni otros), así que todas las fotos (Carretera Austral, Caleta Tortel, Parque Pumalín, Río Baker y Catedrales de Mármol) llevan solo \"Patagonia\" en el texto y no se afirma nada de cada lugar. Revisa que las fotos transmitan otoño y que el foco 50% 50% funcione en el recorte 4:5."
+}
