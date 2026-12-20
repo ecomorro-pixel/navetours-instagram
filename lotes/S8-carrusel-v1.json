@@ -1,0 +1,67 @@
+{
+  "id": "S8-carrusel-v1",
+  "tipo": "carrusel",
+  "articulo": "S8 · Where to Stay in Patagonia: How We Choose Lodging",
+  "publicar": "2026-12-23T10:00:00-03:00",
+  "caption": "A star rating tells you about facilities, not about fit.\n\nWhere you sleep in Patagonia shapes how rested you feel, how far you drive and how much of the region you meet.\nThree ideas behind how we choose lodging, from Torres del Paine to Puerto Natales.\n\nThe full guide is on our journal. Link in bio.\n\n#patagonia #torresdelpaine #chileanpatagonia #tailormadetravel #slowtravel",
+  "laminas": [
+    {
+      "plantilla": "portada",
+      "campos": {
+        "eyebrow": "Patagonia · Lodging",
+        "title": "How We Choose Where to Stay",
+        "subtitle": "From Torres del Paine to Puerto Natales: the thinking behind our choices",
+        "photo": "torres-del-paine-lenga-forest.jpg",
+        "alt": "Landscape in Torres del Paine, Chilean Patagonia",
+        "page": "1/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "01",
+        "title": "Start with the traveler",
+        "body": "Before we look at any property, we ask about comfort, budget and the experience you want. A star rating says little about whether a place fits you, your pace or your route in Torres del Paine and beyond.",
+        "photo": "torres-del-paine-lake-hiker.jpg",
+        "alt": "Traveler in Torres del Paine, Chilean Patagonia",
+        "page": "2/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "02",
+        "title": "Sustainability has three sides",
+        "body": "Social, ecological and economic: they cannot be separated. In Patagonia, from Torres del Paine to the towns around it, a good stay values local culture, uses energy well and keeps the place viable.",
+        "photo": "paine-grande-torres-del-paine.jpg",
+        "alt": "Paine Grande in Torres del Paine, Patagonia",
+        "page": "3/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "03",
+        "title": "Inside the park or in town?",
+        "body": "Staying inside Torres del Paine suits larger budgets and a more immersive stay, and it needs planning well ahead. Puerto Natales works as a flexible base for shorter trips or tighter budgets. Many routes combine both.",
+        "photo": "torres-del-paine-ecocamp-domes-view.jpg",
+        "alt": "Accommodation setting in Torres del Paine, Chilean Patagonia",
+        "page": "4/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "cierre",
+      "campos": {
+        "title": "Plan your stays with us",
+        "body": "Lodging belongs to the whole route. Read how we think about where to sleep in Patagonia, and let's shape your journey together.",
+        "cta": "Link in bio",
+        "page": "5/5"
+      }
+    }
+  ],
+  "nota": "No hay foto nueva de Puerto Natales, así que el post único usa Torres del Paine, que el artículo también menciona. Las descripciones de las fotos son solo nombres de archivo, por eso los textos y los alt no describen su contenido."
+}
