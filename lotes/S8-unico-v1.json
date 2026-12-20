@@ -1,0 +1,22 @@
+{
+  "id": "S8-unico-v1",
+  "tipo": "unico",
+  "articulo": "S8 · Where to Stay in Patagonia: How We Choose Lodging",
+  "publicar": "2026-12-26T10:00:00-03:00",
+  "caption": "Inside the park or in Puerto Natales? Both can be right.\n\nIt depends on the trip: your budget, your timing and how immersive you want your stay in Torres del Paine to be.\nMany routes combine both.\n\nPlan your Patagonia trip. Link in bio.\n\n#patagonia #torresdelpaine #puertonatales #chileanpatagonia #tailormadetravel",
+  "laminas": [
+    {
+      "plantilla": "destino",
+      "campos": {
+        "eyebrow": "Chilean Patagonia",
+        "title": "Torres del Paine",
+        "line": "Stay inside the park or in Puerto Natales: the right base depends on your trip.",
+        "photo": "torres-del-paine-condor.jpg",
+        "alt": "Landscape in Torres del Paine, Chilean Patagonia",
+        "foco": "50% 40%",
+        "texto": "abajo"
+      }
+    }
+  ],
+  "nota": "No hay foto nueva de Puerto Natales, así que el post único usa Torres del Paine, que el artículo también menciona. Las descripciones de las fotos son solo nombres de archivo, por eso los textos y los alt no describen su contenido."
+}
