@@ -1,0 +1,67 @@
+{
+  "id": "S7-carrusel-v1",
+  "tipo": "carrusel",
+  "articulo": "S7 · Atacama and Patagonia in One Trip: Connecting Desert and Ice",
+  "publicar": "2027-01-06T10:00:00-03:00",
+  "caption": "Start in Atacama, then head south: altitude is the reason the order matters.\n\nDesert first, so you can deal with the demanding part of the trip while you have the most energy. Patagonia, including Torres del Paine, is physically more forgiving.\n\nSeven days works as an express version, ten days as a calmer one.\n\nThe full guide is on our journal. Link in bio.\n\n#atacama #patagonia #torresdelpaine #sanpedrodeatacama #chiletravel",
+  "laminas": [
+    {
+      "plantilla": "portada",
+      "campos": {
+        "eyebrow": "San Pedro de Atacama",
+        "title": "Desert and ice in one trip",
+        "subtitle": "Atacama and Patagonia, connected with care",
+        "photo": "san-pedro-de-atacama.jpg",
+        "alt": "San Pedro de Atacama",
+        "page": "1/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "01",
+        "title": "Start in Atacama, then go south",
+        "body": "Several of the most memorable excursions around San Pedro de Atacama take place in the altiplano, well above the town. Deal with the demanding part first. Patagonia is physically more forgiving.",
+        "photo": "san-pedro-de-atacama-2.jpg",
+        "alt": "San Pedro de Atacama",
+        "page": "2/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "02",
+        "title": "Build up the altitude slowly",
+        "body": "Spend the first two days on lower-altitude activities, such as Valle de la Luna. Keep the higher excursions for later, once you know how you feel. If you are unsure, speak with your doctor first.",
+        "photo": "valle-de-la-luna-san-pedro-de-atacama.jpg",
+        "alt": "Valle de la Luna, San Pedro de Atacama",
+        "page": "3/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "campos": {
+        "num": "03",
+        "title": "Give Torres del Paine real time",
+        "body": "Even on a short trip, give Torres del Paine enough time that you are not just driving through it. Our base is Puerto Natales, reached via Punta Arenas or directly, depending on connections.",
+        "photo": "torres-del-paine-tour-operadores.jpg",
+        "alt": "Torres del Paine",
+        "page": "4/5",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "cierre",
+      "campos": {
+        "title": "Seven days or ten",
+        "body": "Seven days is an express version with two bases. Ten days is calmer, with more room in each place. November and December suit both destinations best.",
+        "cta": "Link in bio",
+        "page": "5/5"
+      }
+    }
+  ],
+  "nota": "Todas las fotos coinciden con lugares que el artículo nombra (San Pedro de Atacama, Valle de la Luna, Torres del Paine, El Tatio). Hashtag #elTatio tiene una mayúscula por error: conviene pasarlo a #eltatio antes de publicar. Revisa el encuadre de las fotos, porque no las he visto."
+}
